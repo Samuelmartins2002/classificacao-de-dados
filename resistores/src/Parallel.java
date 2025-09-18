@@ -9,10 +9,10 @@ public class Parallel extends Circuit {
 
     @Override
     public double getResistance() {
-        double inverseSum = 0;
+        double somaInversa = 0;
         for (Circuit c : circuits) {
-            inverseSum += 1.0 / c.getResistance();
+            somaInversa += 1.0 / c.getResistance();
         }
-        return 1.0 / inverseSum;
+        return 1.0 / somaInversa;
     }
 }
